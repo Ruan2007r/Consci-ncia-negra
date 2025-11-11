@@ -1,0 +1,70 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f2f2f2;
+    color: #222;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #000;
+    color: #fff;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+main {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 1rem;
+}
+
+.intro, .personagem, .cultura {
+    background-color: #fff;
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.personagem {
+    text-align: center;
+}
+
+.personagem img.foto {
+    width: 60%;
+    max-width: 350px;
+    border-radius: 10px;
+    margin: 1rem 0;
+}
+
+blockquote {
+    font-style: italic;
+    color: #444;
+    margin-top: 1rem;
+    border-left: 4px solid #000;
+    padding-left: 1rem;
+}
+
+ul {
+    list-style: disc;
+    padding-left: 2rem;
+}
+
+footer {
+    background-color: #000;
+    color: #fff;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
